@@ -1,0 +1,16 @@
+{
+  "name": "BeatLyrics",
+  "description": "Shows synced lyrics for the song you are playing, fetched live from lrclib.net (and lyrics.simpmusic.org as a fallback). Pick the right lyrics with the Lyrics button under Play.",
+  "id": "beatlyrics",
+  "version": "0.2.0",
+  "author": "BeatLyrics",
+  "authorIcon": "https://avatars.githubusercontent.com/u/222251622?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/Lars27110/BeatLyrics/releases/download/Versions/BeatLyrics.qmod",
+  "dependencies": [],
+  "source": "https://github.com/Lars27110/BeatLyrics/",
+  "cover": "https://raw.githubusercontent.com/Lars27110/BeatLyrics/refs/heads/main/e429eef8-6c31-48cf-bebc-0f217fede2be.png",
+  "funding": [],
+  "website": null,
+  "ai": "fully-vibed"
+}
